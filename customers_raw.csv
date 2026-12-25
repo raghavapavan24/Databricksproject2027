@@ -1,0 +1,27 @@
+customer_id,customer_name,email,phone,city,state,registration_date,updated_at
+101,Rahul Sharma,rahul@gmail.com,9876543210,Hyderabad,Telangana,15-01-2024,15-01-2024 10:30
+102,Priya Reddy,priya@gmail.com,9876543211,Bangalore,Karnataka,10-02-2024,10-02-2024 11:20
+103,Arjun Kumar,arjun@gmail,9876543212,Chennai,Tamil Nadu,18-02-2024,18-02-2024 09:15
+104,,unknown@gmail.com,9876543213,Mumbai,Maharashtra,01-03-2024,01-03-2024 12:00
+105,Sneha Patel,sneha@gmail.com,9876543214,hyderabad,Telangana,05-03-2024,05-03-2024 14:10
+106,Kiran Reddy,kiran@gmail.com,12345,Delhi,Delhi,12-03-2024,12-03-2024 15:30
+107,Amit Verma,amit@.com,9876543216,Pune,Maharashtra,20-03-2024,20-03-2024 16:00
+108,,,,Kolkata,West Bengal,02-04-2024,02-04-2024 10:00
+109,Divya Rao,divya@gmail.com,9876543218,CHENNAI,Tamil Nadu,10-04-2024,10-04-2024 11:30
+110,Vikas Singh,vikas@gmail.com,9876543219,Jaipur,Rajasthan,15-04-2024,15-04-2024 13:45
+111,Anjali Mehta,anjali@gmail.com,9876543220,Mumbai,Maharashtra,20-04-2024,20-04-2024 14:30
+112,Suresh Kumar,sureshgmail.com,9876543221,Hyderabad,TS,01-05-2024,01-05-2024 09:00
+113,Neha Sharma,neha@gmail.com,9876543222,Bangalore,Karnataka,05-05-2024,05-05-2024 10:15
+114,Ramesh,ramesh@gmail.com,9876543223,Pune,Maharashtra,10-05-2024,10-05-2024 11:45
+115,Pooja Nair,pooja@gmail.com,9876543224,Kochi,Kerala,15-05-2024,15-05-2024 12:30
+101,Rahul Sharma,rahul.sharma@gmail.com,9876543210,Hyderabad,Telangana,15-01-2024,10-06-2024 10:30
+105,Sneha Patel,sneha.patel@gmail.com,9876543215,Hyderabad,Telangana,05-03-2024,12-06-2024 11:00
+117,Karthik Rao,karthik@gmail.com,9876543226,Hyderabad,Telangana,01-06-2024,01-06-2024 12:00
+118,Meena Das,meena@gmail.com,9876543227,Kolkata,West Bengal,05-06-2024,05-06-2024 13:00
+119,Ajay Kumar,ajay@gmail.com,9876543228,Banglore,Karnataka,10-06-2024,10-06-2024 14:00
+120,Lakshmi Devi,lakshmi@gmail.com,9876543229,Hyderabad,Telangana,,15-06-2024 15:00
+121,Ravi Teja,ravi@gmail.com,98765abc30,Delhi,Delhi,20-06-2024,20-06-2024 16:00
+122,,test@gmail.com,9876543231,Mumbai,Maharashtra,25-06-2024,25-06-2024 17:00
+123,Manoj Kumar,,9876543232,Hyderabad,Telangana,01-07-2024,01-07-2024 09:30
+124,Swathi Reddy,swathi@gmail.com,9876543233,hyderabad,telangana,05-07-2024,05-07-2024 10:30
+125,Naveen,naveen@gmail.com,9876543234,Chennai,Tamil Nadu,10-07-2024,10-07-2024 11:30
